@@ -1,5 +1,12 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/sfornasaro/sfornasaro.r-universe.dev
 	branch = HEAD
+[submodule "unde"]
+	path = unde
+	url = https://github.com/sfornasaro/unde
+	subdir = unde
+[submodule "undeapp"]
+	path = undeapp
+	url = https://github.com/sfornasaro/unde
+	subdir = undeapp
